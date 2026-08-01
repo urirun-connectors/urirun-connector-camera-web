@@ -5,18 +5,38 @@
       "effect": "command",
       "reversible": false,
       "inp": {
-        "port": "?int", "bind": "?str", "action": "?str", "captures_dir": "?str",
-        "title": "?str", "lang": "?str", "token": "?str", "https": "?bool",
-        "certfile": "?str", "keyfile": "?str"
+        "port": "?int",
+        "bind": "?str",
+        "action": "?str",
+        "captures_dir": "?str",
+        "title": "?str",
+        "lang": "?str",
+        "token": "?str",
+        "https": "?bool",
+        "certfile": "?str",
+        "keyfile": "?str"
       },
-      "out": { "connector": "const:webcam", "kind": "const:stream", "live": "bool" },
-      "errors": ["degraded-backend", "precondition-unmet"],
+      "out": {
+        "connector": "const:webcam",
+        "kind": "const:stream",
+        "live": "bool"
+      },
+      "errors": [
+        "degraded-backend",
+        "precondition-unmet"
+      ],
       "examples": [
         {
-          "payload": { "port": 8780 },
+          "payload": {
+            "port": 8780
+          },
           "result": {
-            "ok": true, "connector": "webcam", "kind": "stream", "live": true,
-            "url": "https://203.0.113.5:8780", "pid": 1234
+            "ok": true,
+            "connector": "webcam",
+            "kind": "stream",
+            "live": true,
+            "url": "https://203.0.113.5:8780",
+            "pid": 1234
           }
         }
       ]
@@ -26,12 +46,24 @@
       "effect": "command",
       "reversible": false,
       "inp": {},
-      "out": { "connector": "const:webcam", "kind": "const:stream", "live": "bool", "stopped": "bool" },
+      "out": {
+        "connector": "const:webcam",
+        "kind": "const:stream",
+        "live": "bool",
+        "stopped": "bool"
+      },
       "errors": [],
       "examples": [
         {
           "payload": {},
-          "result": { "ok": true, "connector": "webcam", "kind": "stream", "live": false, "stopped": true, "pid": 1234 }
+          "result": {
+            "ok": true,
+            "connector": "webcam",
+            "kind": "stream",
+            "live": false,
+            "stopped": true,
+            "pid": 1234
+          }
         }
       ]
     },
@@ -40,12 +72,23 @@
       "effect": "query",
       "reversible": false,
       "inp": {},
-      "out": { "connector": "const:webcam", "kind": "const:stream", "live": "bool", "running": "bool" },
+      "out": {
+        "connector": "const:webcam",
+        "kind": "const:stream",
+        "live": "bool",
+        "running": "bool"
+      },
       "errors": [],
       "examples": [
         {
           "payload": {},
-          "result": { "ok": true, "connector": "webcam", "kind": "stream", "live": false, "running": false }
+          "result": {
+            "ok": true,
+            "connector": "webcam",
+            "kind": "stream",
+            "live": false,
+            "running": false
+          }
         }
       ]
     },
@@ -53,20 +96,59 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "limit": "?int", "captures_dir": "?str" },
+      "inp": {
+        "limit": "?int",
+        "captures_dir": "?str"
+      },
       "out": {
-        "connector": "const:webcam", "kind": "const:capture-list", "live": "bool",
-        "cache": "bool", "ttlSeconds": "int", "dir": "str", "count": "int",
-        "pruned": "int", "captures": "list"
+        "connector": "const:webcam",
+        "kind": "const:capture-list",
+        "live": "bool",
+        "cache": "bool",
+        "ttlSeconds": "int",
+        "dir": "str",
+        "count": "int",
+        "pruned": "int",
+        "captures": "list"
       },
       "errors": [],
       "examples": [
         {
           "payload": {},
           "result": {
-            "ok": true, "connector": "webcam", "kind": "capture-list", "live": false,
-            "cache": true, "ttlSeconds": 600, "dir": "/tmp/caps", "count": 0,
-            "pruned": 0, "captures": []
+            "ok": true,
+            "connector": "webcam",
+            "kind": "capture-list",
+            "live": false,
+            "cache": true,
+            "ttlSeconds": 600,
+            "dir": "/tmp/caps",
+            "count": 0,
+            "pruned": 0,
+            "captures": []
+          }
+        }
+      ]
+    },
+    "doctor/query/report": {
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {},
+      "out": {
+        "connector": "str",
+        "version": "str",
+        "status": "str"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "camera-web",
+            "version": "0.1.0",
+            "status": "ready"
           }
         }
       ]

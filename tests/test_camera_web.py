@@ -16,6 +16,7 @@ import urirun_connector_camera_web.core as c
 def test_bindings_valid():
     b = c.urirun_bindings()
     assert set(b["bindings"]) == {
+        "webcam://host/doctor/query/report",
         "webcam://host/server/command/start",
         "webcam://host/server/command/stop",
         "webcam://host/server/query/status",

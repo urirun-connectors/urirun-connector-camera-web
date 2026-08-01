@@ -40,6 +40,7 @@
   "publisher": "if-uri",
   "routes": [
     "webcam://host/captures/query/list",
+    "webcam://host/doctor/query/report",
     "webcam://host/server/command/start",
     "webcam://host/server/command/stop",
     "webcam://host/server/query/status"
