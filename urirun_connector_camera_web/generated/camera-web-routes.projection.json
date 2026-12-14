@@ -1,0 +1,74 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:77df87cde540c69df292d1d5f41b6696bdf4832373e422baf5d49b8718eacd58",
+      "effects": [
+        "read"
+      ],
+      "id": "webcam://host/captures/query/list",
+      "scheme": "webcam",
+      "source_id": "CAMERA_WEB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera_web/connector.manifest.json",
+      "uri": "webcam://host/captures/query/list"
+    },
+    {
+      "content_sha256": "sha256:77df87cde540c69df292d1d5f41b6696bdf4832373e422baf5d49b8718eacd58",
+      "effects": [
+        "read"
+      ],
+      "id": "webcam://host/doctor/query/report",
+      "scheme": "webcam",
+      "source_id": "CAMERA_WEB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera_web/connector.manifest.json",
+      "uri": "webcam://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:77df87cde540c69df292d1d5f41b6696bdf4832373e422baf5d49b8718eacd58",
+      "effects": [
+        "write"
+      ],
+      "id": "webcam://host/server/command/start",
+      "scheme": "webcam",
+      "source_id": "CAMERA_WEB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera_web/connector.manifest.json",
+      "uri": "webcam://host/server/command/start"
+    },
+    {
+      "content_sha256": "sha256:77df87cde540c69df292d1d5f41b6696bdf4832373e422baf5d49b8718eacd58",
+      "effects": [
+        "write"
+      ],
+      "id": "webcam://host/server/command/stop",
+      "scheme": "webcam",
+      "source_id": "CAMERA_WEB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera_web/connector.manifest.json",
+      "uri": "webcam://host/server/command/stop"
+    },
+    {
+      "content_sha256": "sha256:77df87cde540c69df292d1d5f41b6696bdf4832373e422baf5d49b8718eacd58",
+      "effects": [
+        "read"
+      ],
+      "id": "webcam://host/server/query/status",
+      "scheme": "webcam",
+      "source_id": "CAMERA_WEB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera_web/connector.manifest.json",
+      "uri": "webcam://host/server/query/status"
+    }
+  ],
+  "entry_count": 5,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CAMERA_WEB_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_camera_web/connector.registry.policy",
+  "spec_sha256": "sha256:5758e35bcf3b8bbabd9b23490483bcfe0a31c779d0be6db9fac3e8af05cc8a78",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
