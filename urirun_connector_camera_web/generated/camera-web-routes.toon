@@ -1,0 +1,7 @@
+# wellmanifest.registry/toon@1 projection=CAMERA_WEB_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[5]{id,uri,source_kind,effects}:
+  webcam://host/captures/query/list,webcam://host/captures/query/list,connector,read
+  webcam://host/doctor/query/report,webcam://host/doctor/query/report,connector,read
+  webcam://host/server/command/start,webcam://host/server/command/start,connector,write
+  webcam://host/server/command/stop,webcam://host/server/command/stop,connector,write
+  webcam://host/server/query/status,webcam://host/server/query/status,connector,read
